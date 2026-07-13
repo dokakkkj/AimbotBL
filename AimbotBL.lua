@@ -22,7 +22,7 @@ local settings = {
 
 -- BLACK-LIST: Lista de jogadores a serem ignorados
 local blacklist = {
-    "DOKINHA99" -- Adicione mais nomes aqui se necessário
+    "MasterDig99" -- Adicione mais nomes aqui se necessário
 }
 
 -- Função para verificar se um jogador está na blacklist
